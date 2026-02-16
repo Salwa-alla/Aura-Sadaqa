@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --color-sadaqa-gold: #FFD700;
+  --color-casa-night: #001F3F;
+  --sadaqa-gold: var(--color-sadaqa-gold);
+  --casa-night: var(--color-casa-night);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-sadaqa-gold: var(--sadaqa-gold);
+  --color-casa-night: var(--casa-night);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --casa-night: #07142d;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
